@@ -28,6 +28,7 @@ project:
       children:
       - file: S1_Seasonal_SBAS.ipynb
       - file: Error_Analysis.ipynb
+      - file: Report_Valid_Pixel_Coverage.ipynb
       - file: Plots.ipynb
       - file: Output_GeoTiff.ipynb
     - title: Resources
@@ -46,4 +47,3 @@ project:
         title: MintPy Documentation
       - url: https://github.com/insarlab/MintPy
         title: MintPy GitHub Repository
-      
